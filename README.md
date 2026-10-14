@@ -58,7 +58,7 @@ I am **Mohammadreza Gilak**, a control engineering graduate student at **Sharif 
 | Year | Title | Venue | Link |
 |:----:|-------|-------|:----:|
 | 2025 | **Model-Free Inverse Optimal Control Based on Dynamic Linearization** | 11th Int. Conf. on Control, Instrumentation and Automation (ICCIA) | [IEEE Xplore](https://ieeexplore.ieee.org/document/11285957) |
-| 2026 | **An Energy Compensation Approach to Variable Stiffness Single Leg Jumping** | 34th Int. Conf. on Electrical Engineering (ICEE) | |
+| 2026 | **An Energy Compensation Approach to Variable Stiffness Single Leg Jumping** | 34th Int. Conf. on Electrical Engineering (ICEE) | [IEEE Xplore](https://ieeexplore.ieee.org/document/11710800) |
 
 <br/>
 
