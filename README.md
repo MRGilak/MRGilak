@@ -77,11 +77,15 @@ I am **Mohammadreza Gilak**, a control engineering graduate student at **Sharif 
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MRGilak&theme=github_dark" />
-</div>
+</div> -->
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/MRGilak?cardType=github&theme=tokyonight&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+<div align="center">
+  <a href="https://git.io/awesome-stats-card">
+    <img src="https://awesome-github-stats.azurewebsites.net/user-stats/MRGilak?cardType=github&theme=tokyonight&fontFamily=&preferLogin=false" alt="My Awesome Stats" />
+  </a>
+</div>
 
 <br/>
 
